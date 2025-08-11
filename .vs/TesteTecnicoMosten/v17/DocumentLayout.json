@@ -1,0 +1,297 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|c:\\users\\leona\\onedrive\\\u00E1rea de trabalho\\testetecnicomosten\\testetecnicomosten\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|solutionrelative:testetecnicomosten\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|c:\\users\\leona\\onedrive\\\u00E1rea de trabalho\\testetecnicomosten\\testetecnicomosten\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|solutionrelative:testetecnicomosten\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|c:\\users\\leona\\onedrive\\\u00E1rea de trabalho\\testetecnicomosten\\testetecnicomosten\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|solutionrelative:testetecnicomosten\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|c:\\users\\leona\\onedrive\\\u00E1rea de trabalho\\testetecnicomosten\\testetecnicomosten\\controllers\\filmescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|solutionrelative:testetecnicomosten\\controllers\\filmescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|c:\\users\\leona\\onedrive\\\u00E1rea de trabalho\\testetecnicomosten\\testetecnicomosten\\views\\filmes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|solutionrelative:testetecnicomosten\\views\\filmes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|c:\\users\\leona\\onedrive\\\u00E1rea de trabalho\\testetecnicomosten\\testetecnicomosten\\views\\filmes\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|solutionrelative:testetecnicomosten\\views\\filmes\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|c:\\users\\leona\\onedrive\\\u00E1rea de trabalho\\testetecnicomosten\\testetecnicomosten\\views\\filmes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|solutionrelative:testetecnicomosten\\views\\filmes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|c:\\users\\leona\\onedrive\\\u00E1rea de trabalho\\testetecnicomosten\\testetecnicomosten\\views\\filmes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|solutionrelative:testetecnicomosten\\views\\filmes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|c:\\users\\leona\\onedrive\\\u00E1rea de trabalho\\testetecnicomosten\\testetecnicomosten\\views\\filmes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|solutionrelative:testetecnicomosten\\views\\filmes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|c:\\users\\leona\\onedrive\\\u00E1rea de trabalho\\testetecnicomosten\\testetecnicomosten\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|solutionrelative:testetecnicomosten\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|c:\\users\\leona\\onedrive\\\u00E1rea de trabalho\\testetecnicomosten\\testetecnicomosten\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|solutionrelative:testetecnicomosten\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|c:\\users\\leona\\onedrive\\\u00E1rea de trabalho\\testetecnicomosten\\testetecnicomosten\\repositories\\filmerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|solutionrelative:testetecnicomosten\\repositories\\filmerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|c:\\users\\leona\\onedrive\\\u00E1rea de trabalho\\testetecnicomosten\\testetecnicomosten\\repositories\\ifilmerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|solutionrelative:testetecnicomosten\\repositories\\ifilmerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|c:\\users\\leona\\onedrive\\\u00E1rea de trabalho\\testetecnicomosten\\testetecnicomosten\\repositories\\filmecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|solutionrelative:testetecnicomosten\\repositories\\filmecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|c:\\users\\leona\\onedrive\\\u00E1rea de trabalho\\testetecnicomosten\\testetecnicomosten\\models\\filme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|solutionrelative:testetecnicomosten\\models\\filme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|c:\\users\\leona\\onedrive\\\u00E1rea de trabalho\\testetecnicomosten\\testetecnicomosten\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|solutionrelative:testetecnicomosten\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|c:\\users\\leona\\onedrive\\\u00E1rea de trabalho\\testetecnicomosten\\testetecnicomosten\\testetecnicomosten.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2998ADBF-E133-4454-AEAB-616B8418F14F}|TesteTecnicoMosten\\TesteTecnicoMosten.csproj|solutionrelative:testetecnicomosten\\testetecnicomosten.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\Views\\Filmes\\Delete.cshtml",
+              "RelativeDocumentMoniker": "TesteTecnicoMosten\\Views\\Filmes\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\Views\\Filmes\\Delete.cshtml",
+              "RelativeToolTip": "TesteTecnicoMosten\\Views\\Filmes\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T17:31:33.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\Views\\Filmes\\Create.cshtml",
+              "RelativeDocumentMoniker": "TesteTecnicoMosten\\Views\\Filmes\\Create.cshtml",
+              "ToolTip": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\Views\\Filmes\\Create.cshtml",
+              "RelativeToolTip": "TesteTecnicoMosten\\Views\\Filmes\\Create.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAACoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T16:34:52.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\Views\\Filmes\\Edit.cshtml",
+              "RelativeDocumentMoniker": "TesteTecnicoMosten\\Views\\Filmes\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\Views\\Filmes\\Edit.cshtml",
+              "RelativeToolTip": "TesteTecnicoMosten\\Views\\Filmes\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T17:32:09.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IFilmeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\Repositories\\IFilmeRepository.cs",
+              "RelativeDocumentMoniker": "TesteTecnicoMosten\\Repositories\\IFilmeRepository.cs",
+              "ToolTip": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\Repositories\\IFilmeRepository.cs",
+              "RelativeToolTip": "TesteTecnicoMosten\\Repositories\\IFilmeRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAxwA8AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T23:17:11.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "TesteTecnicoMosten\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "TesteTecnicoMosten\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T01:03:02.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "TesteTecnicoMosten\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "TesteTecnicoMosten\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T14:28:41.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\Program.cs",
+              "RelativeDocumentMoniker": "TesteTecnicoMosten\\Program.cs",
+              "ToolTip": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\Program.cs",
+              "RelativeToolTip": "TesteTecnicoMosten\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T14:28:28.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FilmesController.cs",
+              "DocumentMoniker": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\Controllers\\FilmesController.cs",
+              "RelativeDocumentMoniker": "TesteTecnicoMosten\\Controllers\\FilmesController.cs",
+              "ToolTip": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\Controllers\\FilmesController.cs",
+              "RelativeToolTip": "TesteTecnicoMosten\\Controllers\\FilmesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGMAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T16:30:44.56Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\Views\\Filmes\\Details.cshtml",
+              "RelativeDocumentMoniker": "TesteTecnicoMosten\\Views\\Filmes\\Details.cshtml",
+              "ToolTip": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\Views\\Filmes\\Details.cshtml",
+              "RelativeToolTip": "TesteTecnicoMosten\\Views\\Filmes\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T16:39:40.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\Views\\Filmes\\Index.cshtml",
+              "RelativeDocumentMoniker": "TesteTecnicoMosten\\Views\\Filmes\\Index.cshtml",
+              "ToolTip": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\Views\\Filmes\\Index.cshtml",
+              "RelativeToolTip": "TesteTecnicoMosten\\Views\\Filmes\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-08T17:32:24.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "TesteTecnicoMosten\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "TesteTecnicoMosten\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T01:02:48.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "TesteTecnicoMosten\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "TesteTecnicoMosten\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T01:02:50.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FilmeContext.cs",
+              "DocumentMoniker": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\Repositories\\FilmeContext.cs",
+              "RelativeDocumentMoniker": "TesteTecnicoMosten\\Repositories\\FilmeContext.cs",
+              "ToolTip": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\Repositories\\FilmeContext.cs",
+              "RelativeToolTip": "TesteTecnicoMosten\\Repositories\\FilmeContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T14:53:47.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FilmeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\Repositories\\FilmeRepository.cs",
+              "RelativeDocumentMoniker": "TesteTecnicoMosten\\Repositories\\FilmeRepository.cs",
+              "ToolTip": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\Repositories\\FilmeRepository.cs",
+              "RelativeToolTip": "TesteTecnicoMosten\\Repositories\\FilmeRepository.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAzwFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T20:37:25.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Filme.cs",
+              "DocumentMoniker": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\Models\\Filme.cs",
+              "RelativeDocumentMoniker": "TesteTecnicoMosten\\Models\\Filme.cs",
+              "ToolTip": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\Models\\Filme.cs",
+              "RelativeToolTip": "TesteTecnicoMosten\\Models\\Filme.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAawCAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T14:45:04.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\appsettings.json",
+              "RelativeDocumentMoniker": "TesteTecnicoMosten\\appsettings.json",
+              "ToolTip": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\appsettings.json",
+              "RelativeToolTip": "TesteTecnicoMosten\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-08T14:41:39.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TesteTecnicoMosten.csproj",
+              "DocumentMoniker": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\TesteTecnicoMosten.csproj",
+              "RelativeDocumentMoniker": "TesteTecnicoMosten\\TesteTecnicoMosten.csproj",
+              "ToolTip": "C:\\Users\\leona\\OneDrive\\\u00C1rea de Trabalho\\TesteTecnicoMosten\\TesteTecnicoMosten\\TesteTecnicoMosten.csproj",
+              "RelativeToolTip": "TesteTecnicoMosten\\TesteTecnicoMosten.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-08T14:51:29.494Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
